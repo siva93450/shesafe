@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛡️ SheSafe — Women's Safety Companion
 
 > A MERN stack hackathon project for **SDG 5: Gender Equality** and **SDG 11: Sustainable Cities & Communities**
